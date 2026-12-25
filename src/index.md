@@ -4,9 +4,11 @@
 
 I am a staff software engineer with a decade of industry experience.
 
-I currently work at [Workiva](https://www.workiva.com/) on our [no code workflow engine](https://support.workiva.com/hc/en-us/articles/360056193131-Get-started-with-chains).
+I currently work at [Workiva](https://www.workiva.com/) on our AI platform.
 
-I previously worked at [Blackbaud](https://www.blackbaud.com/) on their [nonprofit accounting platform](https://www.blackbaud.com/products/blackbaud-financial-edge-nxt).
+Before that, I worked on Workiva's [no code workflow engine](https://support.workiva.com/hc/en-us/articles/360056193131-Get-started-with-chains).
+
+I started my career at [Blackbaud](https://www.blackbaud.com/), developing their [nonprofit accounting platform](https://www.blackbaud.com/products/blackbaud-financial-edge-nxt).
 
 ---
 
@@ -29,7 +31,7 @@ I also have professional experience with:
 - Docker
 - Github Actions
 
-The agentic model I currently use is **opus-5.5**. <s>It has not been my favorite, or least favorite.</s> Turns out it's really good but the [security warnings are very annoying](./opus5_5.png).
+The agentic model I currently use is **astra-6.3**. I have [abandoned Opus for now](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1).
 
 ---
 
