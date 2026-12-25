@@ -20,4 +20,9 @@ I may self-host again one day, but in the short term, I have to assess the situa
 - Do I trust Akamai, Digital Ocean, and others to have good security posture?
 - Can I even trust my home router and its firmware?
 
-For a hobby, there are too many open security questions. To a Github Pages I go, for now.
+For a hobby, there are too many open security questions. To Github Pages I go, for now.
+
+---
+
+[Written](paper.jpg) by a [human](/).
+
