@@ -44,3 +44,6 @@ I enjoy writing C code as a hobby.
 
 I generated this website with [Pandoc](https://pandoc.org/) and a [shell script](build.sh.txt) from [Markdown](https://github.com/RARowe/andrewrowe.net/tree/master/src).
 
+---
+
+On <i>December 24, 2026</i> I [wrote an article](offline) about decommissioning my Linux servers.
