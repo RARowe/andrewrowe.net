@@ -12,7 +12,4 @@ bash local_dev.bash
 
 # Build
 sh build.sh
-
-# Deploy (with your hostname)
-HOSTNAME=host.name sh deploy.sh
 ```
