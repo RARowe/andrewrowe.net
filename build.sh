@@ -1,5 +1,5 @@
 src="src"
-dist="public"
+dist="docs"
 
 rm -rf "$dist"
 mkdir -p "$dist"
@@ -19,9 +19,9 @@ find "$src" -type f -not -name "*.md" | while read -r file; do
     cp -f "$file" "$target_file"
 done
 
-# Move sources to public/ for download
-cp build.sh public/build.sh.txt
-mkdir public/chant
-mkdir public/chant/christmas
-cp -R chant/ public/
+# Move sources to docs/ for download
+cp build.sh docs/build.sh.txt
+mkdir docs/chant
+mkdir docs/chant/christmas
+cp -R chant/ docs/
 
