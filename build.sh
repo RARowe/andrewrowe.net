@@ -21,7 +21,4 @@ done
 
 # Move sources to docs/ for download
 cp build.sh docs/build.sh.txt
-mkdir docs/chant
-mkdir docs/chant/christmas
-cp -R chant/ docs/
 
