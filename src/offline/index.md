@@ -12,7 +12,7 @@ After almost a decade of self-hosting Linux servers, I am decommissioning them.
 
 A new week brought a new set of critical vulnerabilities for software I host. In the AI age, the "set & forget" approach to Linux server management is likely untenable.
 
-The biggest "threat" I used to face, were poorly configured bots, naively battering default credentials at a password-disabled SSH port. The new threat (and I do mean "threat") is a never-eating, never-sleeping, CVE-aware, self-modifying brute force attack.
+The biggest problem I used to face were poorly configured bots, naively battering default credentials at a password-disabled SSH port. The new threat (and I do mean "threat") is a never-eating, never-sleeping, CVE-aware, self-modifying brute force attack.
 
 I may self-host again one day, but in the short term, I have to assess the situation:
 
@@ -20,7 +20,7 @@ I may self-host again one day, but in the short term, I have to assess the situa
 - Do I trust Akamai, Digital Ocean, and others to have good security posture?
 - Can I even trust my home router and its firmware?
 
-For a hobby, there are too many open security questions. To Github Pages I go, for now.
+There are too many open security questions for me to continue in my previously passive hobby. To Github Pages I go, for now.
 
 ---
 
